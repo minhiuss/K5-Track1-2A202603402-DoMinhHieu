@@ -75,4 +75,10 @@ Cách kiểm chứng: Đến cuối tháng 11/2027, dự đoán được xác nh
 
 | Việc | AI hay bạn? | Kiểm lại thế nào |
 |---|---|---|
-| _(TODO)_ | | |
+| Đánh giá 4 sản phẩm ứng viên (Discord, YouTube, CapCut, Canva) theo 3 điều kiện của Bước 0 | AI (Claude) gợi ý; tôi chọn Canva| AI chỉ đưa nhận định; tôi tự chọn và tự kiểm các nước đi có nguồn công khai ở §1|
+|Viết nội dung §1 (nước đi, bối cảnh, link)|Tôi + Google AI|Đã mở link và đối chiếu với Google AI hỗ trợ tìm link|
+|Viết JTBD và bốn lực ở §2|Tôi, theo gợi ý khung từ AI (Claude)|AI chỉ gợi ý cách làm và nhận xét: thiếu vế “để…”. Nội dung là của tôi|
+|Bóc lớp, gắn nhãn bền/bù model yếu, Bậc 3, kết luận “sai nếu” ở §3|Tôi phán đoán; AI (Claude) nhận xét|AI chỉ ra: thiếu dòng Kênh và lòng tin ở Bậc 3, một nhãn chưa dứt khoát, lỗi định dạng bảng. Nhãn và kết luận do tôi quyết định|
+|Dự đoán §4|Tôi viết; AI (Claude) nhận xét|AI khuyên kiểm tra xem tính năng đã tồn tại chưa. (tôi confirmed chưa)|
+|Dựng khung memo.md, README và đẩy lên repo|AI (Claude)|Nội dung khung chỉ là tiêu đề và bảng trống (outline)|
+
