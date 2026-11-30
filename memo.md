@@ -17,7 +17,7 @@
 
 ## §2 JTBD và bốn lực
 
-**JTBD:** Khi cần làm graphic hoặc slide ra mắt sản phẩm trên Facebook và Instagram trong cùng một ngày, tôi muốn biến brief và ảnh sản phẩm đã có sẵn thành bài đăng mang tính đồng bộ với brand mà vẫn còn thời gian duyệt lại nội dung. 
+**JTBD:** Khi cần làm graphic hoặc slide ra mắt sản phẩm trên Facebook và Instagram trong cùng một ngày, tôi muốn biến brief và ảnh sản phẩm đã có sẵn thành bài đăng mang tính đồng bộ với brand một cách nhanh chóng và chính xác để dành thời gian duyệt lại nội dung. 
 
 **Cách cũ:** Viết brief thủ công, mở thiết kế cũ của campaign trước hoặc tìm template mới, thay ảnh, sửa chữ, chỉnh bố cục 
 
@@ -32,27 +32,33 @@
 
 ## §3 Wrapper hay moat
 
-### Bậc 1 · Bóc lớp
+### Bậc 1 + 2 · Bóc lớp & Model ngày mai
 
-| Lớp | Có? | Bằng chứng |
-|---|---|---|
-| Model nền | | |
-| Giao diện và prompt | | |
-| Quy trình | | |
-| Tích hợp vào việc hằng ngày | | |
-| Dữ liệu riêng của khách | | |
-| Cách đánh giá chất lượng | | |
-| Kênh và lòng tin | | |
-| Phụ thuộc model | | |
+| Lớp | Có? | Bằng chứng | Model ngày mai
+|---|---|---|---|
+| Model nền | Có cả model riêng và model đối tác. Canva Design Model tạo thiết kế có các thành phần chỉnh sửa được. Ở tác vụ video, Canva tích hợp Veo 3 của Google. | https://www.canva.com/newsroom/news/magic-layers https://www.canva.com/newsroom/news/veo3-canva-ai-video/ | Bù model yếu. Đối với khả năng sinh bản nháp. Nếu model phổ thông cũng tạo được bố cục đúng brief, tách riêng chữ, ảnh và giá bán để chỉnh, việc Canva sở hữu model riêng ít ảnh hưởng đến lựa chọn của nhóm marketing. |
+| Giao diện và prompt | Có. Canva AI nhận yêu cầu bằng hội thoại và cho người dùng tiếp tục yêu cầu chỉnh thiết kế. |https://www.canva.com/newsroom/news/canva-create-2026-ai/ | Bù model yếu. Nếu cùng một câu “đổi giá thành 299.000đ, giữ nguyên bố cục” hoạt động tốt ở cả hai nơi, riêng ô chat tạo ra rất ít lý do để ở lại Canva. |
+| Quy trình |Có. Nhóm có thể tạo bài từ mẫu t ương hiệu, chỉnh thiết kế và yêu cầu duyệt trước khi xuất bản. Canva Enterprise còn hỗ trợ nhiều người duyệt | https://www.canva.com/help/create-on-brand-designs https://www.canva.com/help/design-approval | Bền. Dù bản nháp đã đẹp, nhóm vẫn cần biết phiên bản nào được phép đăng và ai có quyền duyệt khi giá bán hoặc thông điệp thay đổi sát giờ. |
+| Tích hợp vào việc hằng ngày | Có. Content Planner cho phép lên lịch từ trình chỉnh sửa tới Facebook và Instagram. Mỗi lượt lên lịch áp dụng cho một nền tảng. | https://www.canva.com/help/content-planner | Bền. Sau khi tạo ảnh, nhóm vẫn phải đưa đúng bản lên đúng tài khoản, đúng giờ. Kết nối với các kênh mà nhóm đang vận hành tiếp tục có giá trị.|
+| Dữ liệu riêng của khách | Có. Doanh nghiệp đưa mẫu riêng vào Brand Kit để Canva AI dùng khi tạo nội dung. Quản trị viên có thể giới hạn người được truy cập mẫu hoặc xuất bản. | https://www.canva.com/help/create-on-brand-designs/ https://www.canva.com/help/setting-up-team-permissions | Bền. Khách có thể mang logo và font sang nơi khác, nhưng vẫn phải xác định mẫu nào còn hiệu lực, nhóm nào được dùng và ai chịu trách nhiệm cập nhật. |
+| Cách đánh giá chất lượng | Có, ở hai cấp. Khi đánh giá model Craft, designer chuyên nghiệp của Canva cùng các nhà nghiên cứu đã so sánh hơn 25.000 cặp ảnh. Khi chạy chiến dịch, người duyệt do doanh nghiệp chỉ định quyết định bài nào được đăng. | https://www.canva.com/newsroom/news/canva-craft/ https://www.canva.com/help/design-approval/ | Bền ở khâu duyệt theo thương hiệu. Một model giỏi về bố cục vẫn cần người có thẩm quyền xác nhận giá, thông điệp và hình sản phẩm có phù hợp với chiến dịch cụ thể hay không. | 
+| Kênh và lòng tin | Có. Canva đưa AI vào bộ công cụ đã có người dùng. Tháng 9/2026, hãng cho biết hơn 100 triệu người dùng Canva để thuyết trình mỗi tháng. Với doanh nghiệp, quản trị viên có thể giới hạn quyền tải xuống, dùng mẫu và xuất bản. | https://www.canva.com/newsroom/news/visual-suite-100-updates/ https://www.canva.com/help/setting-up-team-permissions | Bền với nhóm đã dùng Canva. Họ có thể thử AI trong công cụ quen thuộc và giữ quyền kiểm soát xuất bản hiện có. Số người dùng chứng minh lợi thế phân phối, còn bằng chứng cho lòng tin ở đây là cơ chế kiểm soát cụ thể.
+| Phụ thuộc model | Có, mức độ tùy tác vụ. Canva cho biết họ tích hợp Veo 3 trong vài tuần. Trong khi đó, Magic Layers dùng Design Model riêng để tách chữ, thành phần và giữ cấu trúc bố cục. | https://www.canva.com/newsroom/news/ai-discovery-week/ https://www.canva.com/newsroom/news/magic-layers/| Bù model yếu nếu chỉ xét khả năng gọi một model từ bên ngoài. Tích hợp thêm Veo 3 trong vài tuần cho thấy Canva có thể bổ sung nhà cung cấp nhanh ở một tác vụ. Muốn thay model cho thiết kế nhiều lớp, hãng vẫn phải kiểm tra khả năng chỉnh sửa sau khi sinh. |
 
-### Bậc 2 · "Model ngày mai"
-_(TODO: nhãn bù model yếu / bền + một câu vì sao, cho từng lớp)_
 
 ### Bậc 3 · "Chép trong 6 tháng"
-_(TODO)_
+Ngày 17/04/2026, Anthropic ra mắt Claude Design dưới dạng nghiên cứu thử nghiệm, cho phép tạo thiết kế, slide và nguyên mẫu bằng hội thoại. Đáng chú ý, người dùng có thể chuyển bản nháp từ Claude Design sang Canva để chỉnh tiếp, áp dụng thương hiệu và cộng tác. Đây là ví dụ thực tế cho thấy đối thủ đã cạnh tranh được ở khâu lên ý tưởng, đồng thời Canva vẫn có vai trò ở khâu hoàn thiện. 
+|Lớp bền|	Đối thủ có thể chép gì trong sáu tháng?|Phần khó chép và các lớp phải ghép với nhau|
+|---|---|---|
+|Quy trình|Có thể xây luồng tạo bản nháp, gửi duyệt và xuất bản.|Muốn thay Canva trong một nhóm đang hoạt động, đối thủ phải đưa đúng mẫu đến đúng người duyệt và bảo đảm người đăng lấy đúng phiên bản.|
+|Tích hợp hằng ngày|Có thể xây lịch nội dung và kết nối các nền tảng xã hội.|Từng khách hàng vẫn phải cấp quyền tài khoản, chuyển lịch và kiểm tra các bài đang chờ. Lịch đăng ghép với tài khoản thật và bản đã duyệt.|
+|Dữ liệu riêng của khách|Có thể cho nhập logo, màu, font và mẫu. Với nhóm ít mẫu, lợi thế này khá dễ mất.|Với doanh nghiệp nhiều nhãn hàng, công sức nằm ở việc chuyển mẫu mà vẫn giữ khả năng chỉnh sửa, chọn đúng mẫu hiện hành và phân quyền cho từng nhóm.|
+|Đánh giá chất lượng|Có thể thuê designer, lập tiêu chí chấm và bổ sung nút phê duyệt.|Đối thủ cần người có chuyên môn và tập ví dụ để đánh giá thiết kế nhất quán. Ở cấp khách hàng, họ còn cần người hiểu từng thương hiệu tham gia duyệt bài thật.|
+
+https://www.anthropic.com/news/claude-design-anthropic-labs
 
 ### Bậc 4 · Kết luận
-_Lớp bọc của Canva [mỏng / vừa / dày], vì …. Kết luận này sai nếu …._
+Lớp bọc của Canva AI dày đối với nhóm marketing đã làm việc trên Canva, vì mẫu thương hiệu, quyền duyệt và lịch đăng cùng quyết định bản nào được đưa ra công chúng. Kết luận này sai nếu một đối thủ giúp nhóm này chuyển được các mẫu, quyền và lịch hiện có rồi chạy trọn chiến dịch nhanh ngang Canva mà không làm tăng số lỗi thương hiệu.
 
 ## §4 Dự đoán
 
