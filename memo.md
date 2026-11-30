@@ -63,7 +63,13 @@ Lớp bọc của Canva AI dày đối với nhóm marketing đã làm việc tr
 
 ## §4 Dự đoán
 
-_(TODO)_
+Dự đoán: Trong khoảng tháng 5–11/2027, Canva AI có thể sẽ cho nhóm marketing cập nhật và gửi duyệt lại nhiều phiên bản của cùng một chiến dịch bằng một yêu cầu. Ví dụ, khi giá đổi từ 299.000đ xuống 279.000đ, người dùng có thể yêu cầu sửa cả bài Facebook lẫn Instagram. Canva sẽ hiển thị phần thay đổi trên từng bản để người phụ trách duyệt trước khi đăng.
+
+Dựa trên lớp nào ở Bước 3? Canva sẽ đầu tư sâu hơn vào quy trình duyệt và tích hợp với lịch đăng. Hai lớp này ghép với nhau để người phụ trách biết bản nào vừa sửa, bản nào đã được duyệt lại và bản nào còn chờ trước giờ đăng.
+
+Lập luận: Ở Bước 1, Canva đã gom các tác vụ AI vào Magic Studio vào tháng 10/2023, rồi đưa chúng vào giao diện hội thoại với Canva AI vào tháng 4/2025. Bước đi tiếp theo hợp lý là cho một yêu cầu tác động lên nhiều thiết kế liên quan. Nó giải quyết đúng lực đẩy mạnh nhất ở Bước 2: khi brief đổi sát giờ, một lần sửa sót có thể khiến Facebook đăng giá mới còn Instagram vẫn hiện giá cũ.
+
+Cách kiểm chứng: Đến cuối tháng 11/2027, dự đoán được xác nhận nếu Canva cho phép người dùng thực hiện trọn quy trình sửa nhiều phiên bản → xem thay đổi từng bản → gửi duyệt lại từ cùng một yêu cầu.
 
 ## §5 AI log
 
